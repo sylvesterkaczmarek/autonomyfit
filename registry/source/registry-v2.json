@@ -4318,21 +4318,21 @@
           "text"
         ]
       },
-      "notes": "non-standard licence identifier: openmdw-1.1; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated",
+      "notes": "non-standard licence identifier: openmdw-1.1; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated",
       "parameters": {
         "flops_b": null,
         "millions": 630.800504
       },
       "task": "vlm",
       "upstream": {
-        "last_checked": "2026-12-05T14:27:52.009561Z",
+        "last_checked": "2026-12-11T22:04:00.623889Z",
         "release_date": "2026-09-03",
-        "revision": "b2df0e5fcedd292f502e92255d5d3db5b8070685",
+        "revision": "c06ae3d0360b0c7ad02dd2c8ca678eb8d379f423",
         "source_id": "nvidia:nvidia/Nemotron-3.5-Parse",
         "source_url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
       },
       "verification": {
-        "last_verified": "2026-12-05T14:27:52.009561Z",
+        "last_verified": "2026-12-11T22:04:00.623889Z",
         "status": "source_verified"
       }
     },
@@ -10067,11 +10067,11 @@
     }
   ],
   "registry": {
-    "expires_at": "2027-03-05T14:27:52.009561Z",
-    "generated_at": "2026-12-05T14:27:52.009561Z",
+    "expires_at": "2027-03-11T22:04:00.623889Z",
+    "generated_at": "2026-12-11T22:04:00.623889Z",
     "name": "autonomyfit-official",
     "publisher": "registry-publish.yml@refs/heads/main",
-    "registry_version": 50,
+    "registry_version": 51,
     "source_repository": "https://github.com/sylvesterkaczmarek/autonomyfit"
   },
   "schema_version": 2
