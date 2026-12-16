@@ -7408,6 +7408,71 @@
           "transformers"
         ]
       },
+      "display_name": "vit-base-patch16-384",
+      "evidence": {
+        "accuracy": [],
+        "benchmark_refs": [],
+        "compatibility": [
+          {
+            "source_id": "huggingface:google/vit-base-patch16-384",
+            "source_url": "https://huggingface.co/google/vit-base-patch16-384"
+          }
+        ],
+        "memory": []
+      },
+      "family": {
+        "name": "vit",
+        "variant": "base-patch16-384"
+      },
+      "id": "vit-base-patch16-384",
+      "input": {
+        "height": null,
+        "kind": "image",
+        "notes": "Input shape was not inferred during metadata-only discovery.",
+        "size": null,
+        "width": null
+      },
+      "license": {
+        "note": null,
+        "source_url": "https://huggingface.co/google/vit-base-patch16-384",
+        "spdx": "apache-2.0",
+        "status": "published"
+      },
+      "modalities": {
+        "input": [
+          "image"
+        ],
+        "output": [
+          "class-label"
+        ]
+      },
+      "notes": null,
+      "parameters": {
+        "flops_b": null,
+        "millions": 86.859496
+      },
+      "task": "classification",
+      "upstream": {
+        "last_checked": "2026-12-16T16:04:05.106861Z",
+        "release_date": "2022-03-02",
+        "revision": "2960116e809e2fca84146dbb240289aee7db4827",
+        "source_id": "huggingface:google/vit-base-patch16-384",
+        "source_url": "https://huggingface.co/google/vit-base-patch16-384"
+      },
+      "verification": {
+        "last_verified": "2026-12-16T16:04:05.106861Z",
+        "status": "source_verified"
+      }
+    },
+    {
+      "compatibility": {
+        "precisions": [],
+        "quantizations": [],
+        "runtimes": [
+          "pytorch",
+          "transformers"
+        ]
+      },
       "display_name": "vit-base-patch32-224-in21k",
       "evidence": {
         "accuracy": [],
@@ -10067,11 +10132,11 @@
     }
   ],
   "registry": {
-    "expires_at": "2027-03-11T22:04:00.623889Z",
-    "generated_at": "2026-12-11T22:04:00.623889Z",
+    "expires_at": "2027-03-16T16:04:05.106861Z",
+    "generated_at": "2026-12-16T16:04:05.106861Z",
     "name": "autonomyfit-official",
     "publisher": "registry-publish.yml@refs/heads/main",
-    "registry_version": 51,
+    "registry_version": 52,
     "source_repository": "https://github.com/sylvesterkaczmarek/autonomyfit"
   },
   "schema_version": 2
