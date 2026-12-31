@@ -4318,21 +4318,21 @@
           "text"
         ]
       },
-      "notes": "non-standard licence identifier: openmdw-1.1; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated",
+      "notes": "non-standard licence identifier: openmdw-1.1; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated; upstream revision changed; prior benchmark status was invalidated",
       "parameters": {
         "flops_b": null,
         "millions": 630.800504
       },
       "task": "vlm",
       "upstream": {
-        "last_checked": "2026-12-11T22:04:00.623889Z",
+        "last_checked": "2026-12-31T13:13:58.127677Z",
         "release_date": "2026-09-03",
-        "revision": "c06ae3d0360b0c7ad02dd2c8ca678eb8d379f423",
+        "revision": "ea4498684b9dcd862e3b5a38275ba9532b73ca8f",
         "source_id": "nvidia:nvidia/Nemotron-3.5-Parse",
         "source_url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse"
       },
       "verification": {
-        "last_verified": "2026-12-11T22:04:00.623889Z",
+        "last_verified": "2026-12-31T13:13:58.127677Z",
         "status": "source_verified"
       }
     },
@@ -6135,6 +6135,71 @@
       },
       "verification": {
         "last_verified": "2026-10-13T12:46:13.211024Z",
+        "status": "source_verified"
+      }
+    },
+    {
+      "compatibility": {
+        "precisions": [],
+        "quantizations": [],
+        "runtimes": [
+          "pytorch",
+          "transformers"
+        ]
+      },
+      "display_name": "rtdetr_r50vd",
+      "evidence": {
+        "accuracy": [],
+        "benchmark_refs": [],
+        "compatibility": [
+          {
+            "source_id": "huggingface:PekingU/rtdetr_r50vd",
+            "source_url": "https://huggingface.co/PekingU/rtdetr_r50vd"
+          }
+        ],
+        "memory": []
+      },
+      "family": {
+        "name": "rtdetr-r50vd",
+        "variant": null
+      },
+      "id": "rtdetr-r50vd",
+      "input": {
+        "height": null,
+        "kind": "image",
+        "notes": "Input shape was not inferred during metadata-only discovery.",
+        "size": null,
+        "width": null
+      },
+      "license": {
+        "note": null,
+        "source_url": "https://huggingface.co/PekingU/rtdetr_r50vd",
+        "spdx": "apache-2.0",
+        "status": "published"
+      },
+      "modalities": {
+        "input": [
+          "image"
+        ],
+        "output": [
+          "object-detections"
+        ]
+      },
+      "notes": null,
+      "parameters": {
+        "flops_b": null,
+        "millions": 43.019372
+      },
+      "task": "detection",
+      "upstream": {
+        "last_checked": "2026-12-31T13:13:58.127677Z",
+        "release_date": "2024-05-29",
+        "revision": "df939e661d8c52e80608d1ec566561aabd25a4e7",
+        "source_id": "huggingface:PekingU/rtdetr_r50vd",
+        "source_url": "https://huggingface.co/PekingU/rtdetr_r50vd"
+      },
+      "verification": {
+        "last_verified": "2026-12-31T13:13:58.127677Z",
         "status": "source_verified"
       }
     },
@@ -10132,11 +10197,11 @@
     }
   ],
   "registry": {
-    "expires_at": "2027-03-16T16:04:05.106861Z",
-    "generated_at": "2026-12-16T16:04:05.106861Z",
+    "expires_at": "2027-03-31T13:13:58.127677Z",
+    "generated_at": "2026-12-31T13:13:58.127677Z",
     "name": "autonomyfit-official",
     "publisher": "registry-publish.yml@refs/heads/main",
-    "registry_version": 52,
+    "registry_version": 53,
     "source_repository": "https://github.com/sylvesterkaczmarek/autonomyfit"
   },
   "schema_version": 2
